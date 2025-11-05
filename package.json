@@ -1,0 +1,93 @@
+{
+  "$schema": "https://www.raycast.com/schemas/extension.json",
+  "name": "capacities",
+  "title": "Capacities",
+  "description": "Search and manage your Capacities content directly from Raycast",
+  "icon": "icon.png",
+  "author": "your-github-username",
+  "contributors": [
+    "steffenble"
+  ],
+  "categories": [
+    "Productivity",
+    "Developer Tools"
+  ],
+  "license": "MIT",
+  "platforms": ["Windows", "macOS"],
+  "commands": [
+    {
+      "name": "search-content",
+      "title": "Search Content",
+      "subtitle": "Capacities",
+      "description": "Search across all your Capacities spaces",
+      "mode": "view"
+    },
+    {
+      "name": "open-space",
+      "title": "Open Space",
+      "subtitle": "Capacities",
+      "description": "Quickly open a Capacities space",
+      "mode": "view"
+    },
+    {
+      "name": "save-weblink",
+      "title": "Save Weblink",
+      "subtitle": "Capacities",
+      "description": "Save a weblink to your Capacities space",
+      "mode": "view"
+    },
+    {
+      "name": "daily-note",
+      "title": "Add to Daily Note",
+      "subtitle": "Capacities",
+      "description": "Add content to your daily note",
+      "mode": "view"
+    },
+    {
+      "name": "sync-data",
+      "title": "Synchronize Data",
+      "subtitle": "Capacities",
+      "description": "Refresh spaces and structures data",
+      "mode": "no-view"
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "Your Capacities API key (get it from Settings > Capacities API)",
+      "placeholder": "Enter your Capacities API key"
+    },
+    {
+      "name": "apiUrl",
+      "type": "textfield",
+      "required": false,
+      "title": "API URL",
+      "description": "Capacities API base URL",
+      "default": "https://api.capacities.io",
+      "placeholder": "https://api.capacities.io"
+    }
+  ],
+  "dependencies": {
+    "@raycast/api": "^1.103.2",
+    "@raycast/utils": "^1.19.1",
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "@raycast/eslint-config": "^1.0.11",
+    "@types/node": "^20.10.0",
+    "@types/react": "^18.2.45",
+    "eslint": "^8.56.0",
+    "prettier": "^3.1.1",
+    "typescript": "^5.3.3"
+  },
+  "scripts": {
+    "build": "ray build -e dist",
+    "dev": "ray develop",
+    "fix-lint": "ray lint --fix",
+    "lint": "ray lint",
+    "publish": "npx @raycast/api@latest publish"
+  }
+}
